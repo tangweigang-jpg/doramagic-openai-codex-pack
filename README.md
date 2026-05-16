@@ -17,7 +17,7 @@ This is an independent capability pack for openai/codex: host instructions, prom
 3. Verify by running `06_EVALS/smoke_check.md`. If it fails, open `03_PITFALL_LOG.md`.
 
 Quick links:
-[Start](./AGENTS.md) · [Prompt](./01_PROMPT_PREVIEW.md) · [Evals](./06_EVALS/) · [Pitfalls](./03_PITFALL_LOG.md)
+[Start](./AGENTS.md) · [Prompt](./01_PROMPT_PREVIEW.md) · [Evals](./06_EVALS/) · [Pitfalls](./03_PITFALL_LOG.md) · [Manual](./05_HUMAN_MANUAL.md)
 
 Your Codex agent says it is ready. It is not.
 
