@@ -8,7 +8,7 @@ Pack version: `v1.0.0` · Last updated: `2026-05-14`
 
 Languages: English | [中文](./README.zh-CN.md)
 
-This is an independent AI context resource pack for openai/codex.: host instructions, prompt preview, evals, pitfalls, and recovery rules you can load into Claude Code, Codex, Cursor, Aider, and other AI coding agents.
+This is an independent AI context resource pack for openai/codex: host instructions, prompt preview, evals, pitfalls, and recovery rules you can load into Claude Code, Codex, Cursor, Aider, and other AI coding agents.
 
 ## Copy / Run / Verify
 
